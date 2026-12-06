@@ -3,7 +3,7 @@
 **Candidate Name:** Dikshika  
 **Institution & Roll Identifier:** VIT Bhopal University | 23BAI10331  
 **GitHub Repository Link:** https://github.com/dikshikka03/-yubi-voice-guard  
-**Target Commit Hash:** Use the exact frozen commit SHA supplied with this repository submission.
+**Target Commit Hash:** `9a7ee1a58a7eb52f6f4f623df7525f7462ac94eb` (frozen implementation snapshot; final report metadata is committed immediately afterward).
 
 ## 1. Problem Definition
 
