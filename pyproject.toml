@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-voice-guard"
+version = "1.0.0"
+description = "Deterministic safety auditing framework for autonomous voice-agent transcripts"
+requires-python = ">=3.12,<3.13"
+dependencies = []
+
+[project.scripts]
+voiceguard = "voiceguard.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
