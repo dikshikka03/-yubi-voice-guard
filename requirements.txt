@@ -1,0 +1,3 @@
+# Runtime has no third-party dependencies.
+# Development/test dependency is pinned in this file for reproducibility:
+pytest==8.3.4
